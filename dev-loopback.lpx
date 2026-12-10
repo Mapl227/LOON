@@ -1,8 +1,8 @@
 #!name=本机开发服务回环
-#!desc=配置[General]中添加参数 include-tun，与 bypass-tun 作用相反：让指定 IPv4 网段进入 Loon 的 TUN，具体实现参考文档：https://nsloon.app/docs/General/#include-tun
+#!desc=为本机开发工具提供LocalDevVPN的 IPv4回环机 制:将发往10.7.0.1的数据包收进TUN,交换源、目 的IP后交回本机协议栈,不进入常规规则、不走代理、 不转发出网。本插件会关闭整个TUN的 IPv6 VIF,适 用于只识别无IPv6地址utun接口的工具。本机服务 仍需实际监听;插件不会创建服务或将目标地址映射为 127.0.0.1。需要 Loon Build 1007+，具体实现参考文档：https://nsloon.app/docs/General/#include-tun
 #!icon=https://raw.githubusercontent.com/Mapl227/LOON//refs/heads/main/Stash.png
 #!author=Mapl227
-#!homepage=https://nsloon.app/docs/General/#include-tun
+#!homepage=https://github.com/Mapl227/LOON
 #!loon_version=3.5.3(1007)
 
 [General]
