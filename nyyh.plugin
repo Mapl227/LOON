@@ -1,0 +1,5 @@
+#!name=农行防代理检测
+#!desc=    
+
+[Rule]
+DOMAIN,msmp.abchina.com.cn,REJECT
