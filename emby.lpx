@@ -1,0 +1,14 @@
+
+#!name = Emby代理指向
+#!desc = 
+
+
+# Geetv
+DOMAIN,cf.sfcj.org,PROXY
+DOMAIN,media.emby.pro,PROXY
+# paul
+DOMAIN,cf.imetyou.top,PROXY
+# yusen
+DOMAIN,yuchu.tv,PROXY
+# CCemby
+DOMAIN,ccemby.eu.org,PROXY
