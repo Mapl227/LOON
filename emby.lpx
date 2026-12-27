@@ -2,7 +2,7 @@
 #!name = Emby代理指向
 #!desc = 
 
-
+[Rule]
 # Geetv
 DOMAIN,cf.sfcj.org,PROXY
 DOMAIN,media.emby.pro,PROXY
